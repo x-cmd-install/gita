@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,977 · **Forks**: 95 · **Open issues**: 158 · **Contributors**: 34
+- **Stars**: 1,978 · **Forks**: 95 · **Open issues**: 158 · **Contributors**: 34
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 0 | 1 | 5 | 0 | 0 | 1 |
-| 90d | 2026-09-20 | 0 | 1 | 6 | 0 | 0 | 1 |
-| last180d | 2026-06-22 | 0 | 1 | 9 | 0 | 0 | 1 |
-| 360d | 2025-12-24 | 0 | 3 | 12 | 0 | 0 | 3 |
-| last720d | 2024-12-29 | 3 | 9 | 12 | 8 | 8 | 18 |
+| 30d | 2026-11-20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 5 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 1 | 6 | 0 | 0 | 1 |
+| last180d | 2026-06-23 | 0 | 1 | 8 | 0 | 0 | 1 |
+| 360d | 2025-12-25 | 0 | 3 | 12 | 0 | 0 | 3 |
+| last720d | 2024-12-30 | 3 | 9 | 12 | 8 | 8 | 18 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for gita lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:34:56Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:27:23Z._
